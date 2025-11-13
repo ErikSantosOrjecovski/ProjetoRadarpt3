@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radar de Multas - Multas Registradas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <h1>Radar de Multas - Sistema IoT</h1>
+    <nav>
+    <ul>
+    <li><a href="index.html">Início</a></li>
+    <li><a href="buscar.html">Buscar Veículo</a></li>
+    <li><a href="multas.html" class="ativo">Multas</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+    </ul>
+    </nav>
+    </header>
+
+    <main>
+    <section class="multas">
+    <h2>Lista de Multas Registradas</h2>
+    <p>Confira abaixo todas as multas registradas em tempo real pelo sistema de radar IoT.</p>
+
+    <table class="table table-striped"> 
+    <thead>
+    <tr>
+    <th>Placa</th>
+    <th>Cor</th>
+    <th>Valor da Multa</th>
+       <th>Hora</th>  <th>Status</th>
+    </tr>
+       </thead>
+    <tbody id="tabela-multas-corpo"> 
+    </tbody>
+    </table>
+       </section>
+     </main>
+
+    <footer>
+    <p>© 2025 Projeto Radar IoT - SENAI</p>
+     </footer>
+
+     <script src="script-multas.js"></script> 
+
+</body>
+</html>

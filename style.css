@@ -1,0 +1,131 @@
+/* Reseta margens e fontes básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f6fa;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #273c75;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Aba ativa no menu */
+nav a.ativo {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* Conteúdo principal */
+main {
+    padding: 30px;
+    text-align: center;
+}
+
+.busca {
+    margin-bottom: 40px;
+}
+
+/* Input e botão */
+input[type="text"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 200px;
+}
+
+button {
+    background-color: #273c75;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #40739e;
+}
+
+/* Tabela */
+table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #273c75;
+    color: white;
+}
+
+/* Status */
+.pendente {
+    color: #e84118;
+    font-weight: bold;
+}
+
+.pago {
+    color: #44bd32;
+    font-weight: bold;
+}
+
+/* Título "EXEMPLO" */
+.resultado h3 {
+    font-size: 1rem;
+    color: #273c75;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 50px;
+    background-color: #273c75;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
